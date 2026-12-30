@@ -1,0 +1,4 @@
+# Proje kökü web'e kapalıdır (.env, database/, vendor/, includes/, cron/ ...).
+# Yalnızca public/ ve assets/ kendi .htaccess dosyalarıyla açılır.
+Require all denied
+Options -Indexes

@@ -1,0 +1,20 @@
+{
+    "name": "Enerji Tüketim Analiz Sistemi",
+    "short_name": "EYS",
+    "description": "BUSKI Terfi Merkezleri enerji ve su tüketim analiz sistemi",
+    "start_url": "login.php",
+    "scope": "./",
+    "id": "/enerji-analiz/public/",
+    "display": "standalone",
+    "background_color": "#eef3fc",
+    "theme_color": "#0d2e7a",
+    "orientation": "portrait-primary",
+    "lang": "tr",
+    "dir": "ltr",
+    "icons": [
+        { "src": "../assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "../assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "../assets/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+        { "src": "../assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}
