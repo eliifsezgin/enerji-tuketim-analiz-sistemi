@@ -1,5 +1,7 @@
 # Enerji Tüketim Analiz Sistemi
 
+> Bu proje staj kapsamında geliştirilmiştir. İçindeki tüm veriler örnektir, gerçek kayıt içermez.
+
 Su terfi istasyonlarının elektrik ve su sayacı okumalarını kaydeden, enerji verimliliğini (kWh/m³) izleyen web uygulaması. PHP ve MariaDB ile yazıldı.
 
 ## Özellikler
